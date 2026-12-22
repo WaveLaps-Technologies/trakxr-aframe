@@ -1,1 +1,1 @@
-{"name":"trakxr-aframe","private":true,"type":"module","scripts":{"start":"node serve.mjs"},"dependencies":{"@wavelaps/trakxr-sdk":"^0.1.2","aframe":"1.7.1"}}
+{"name":"trakxr-aframe","private":true,"type":"module","scripts":{"start":"node serve.mjs"},"dependencies":{"@wavelaps/trakxr-sdk": "^0.1.5","aframe":"1.7.1"}}
