@@ -28,4 +28,8 @@ npm start          # http://localhost:8791/landing.html
 `TrakXRAFrame.pipelineModule(sceneEl, {followPose})` in the camera pipeline: `followPose: true` for world tracking,
 `false` for poster tracking.
 
+`loader.js` is the pages' one loader, from page open until AR runs: Start shows the download of the engine and the
+scene, a status stays up after the tap until the first tracked frame, and errors come with Retry. It runs on the SDK's
+loading events (`trakxr:stage`, `trakxr:progress`, `trakxr:ready`, `trakxr:error` on `window`).
+
 See LICENSE and THIRD_PARTY_NOTICES.md.
